@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100d20">
+    <meta name="description" content="A little universe full of memories, adventures and friendship.">
+
+    <title>TWINN UNIVERSE ♡</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/island-3d.css">
+    <link rel="stylesheet" href="css/memory-house.css">
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- WELCOME SCREEN -->
+    <main id="welcome-screen">
+        <div class="stars" id="stars"></div>
+
+        <div class="welcome-content">
+            <div class="universe-icon">🌌</div>
+
+            <p class="eyebrow">A LITTLE WORLD FOR TWO</p>
+
+            <h1>
+                TWINN<br>
+                <span>UNIVERSE</span>
+            </h1>
+
+            <p class="welcome-description">
+                Every memory has a place.<br>
+                Every adventure has a story.<br>
+                And this universe is ours.
+            </p>
+
+            <div class="portal-container">
+                <div class="portal"><span>✦</span></div>
+            </div>
+
+            <button id="enter-universe">
+                ENTER OUR UNIVERSE ♡
+            </button>
+
+            <p class="footer-text">MADE WITH LOVE & FRIENDSHIP</p>
+        </div>
+    </main>
+
+    <!-- MAIN UNIVERSE -->
+    <main id="universe-screen" class="hidden">
+
+        <button id="back-button" class="back-button">
+            ← BACK
+        </button>
+
+        <header class="main-header">
+            <div>
+                <p class="eyebrow">WELCOME BACK, TWINN</p>
+                <h2>Our Little Universe ♡</h2>
+            </div>
+
+            <div class="profile-icon">🌸</div>
+        </header>
+
+        <section class="island-world">
+
+            <div class="floating-star star-one">✦</div>
+            <div class="floating-star star-two">✧</div>
+            <div class="floating-star star-three">✦</div>
+
+            <button class="island island-one" data-island="minecraft">
+                <span>⛏️</span>
+                <h3>Minecraft World</h3>
+                <p>Our adventures</p>
+                <small>EXPLORE ISLAND →</small>
+            </button>
+
+            <button class="island island-two" data-island="notebook">
+                <span>📖</span>
+                <h3>Twinn Notebook</h3>
+                <p>Our little secrets</p>
+                <small>EXPLORE ISLAND →</small>
+            </button>
+
+            <button class="island island-three" data-island="memory">
+                <span>📸</span>
+                <h3>Memory Island</h3>
+                <p>Moments worth keeping</p>
+                <small>EXPLORE ISLAND →</small>
+            </button>
+
+            <button class="island island-four" data-island="roblox">
+                <span>🎮</span>
+                <h3>Our Roblox World</h3>
+                <p>Our gaming memories</p>
+                <small>EXPLORE ISLAND →</small>
+            </button>
+
+            <button class="island island-five" data-island="memory-house">
+                <span>🏡</span>
+                <h3>Memory House</h3>
+                <p>Our memory museum</p>
+                <small>ENTER THE HOUSE →</small>
+            </button>
+
+        </section>
+
+        <footer class="universe-footer">
+            By: JxffVibes♡
+        </footer>
+
+    </main>
+
+    <!-- MINECRAFT ROOM -->
+    <main id="room-minecraft" class="room-screen hidden">
+
+        <button class="room-back-button">
+            ← BACK TO UNIVERSE
+        </button>
+
+        <div class="room-content">
+            <div class="room-icon">⛏️</div>
+            <p class="eyebrow">OUR ADVENTURES</p>
+            <h2>Minecraft World</h2>
+
+            <p class="room-description">
+                Every world has a story.
+                Let's keep ours here.
+            </p>
+
+            <div class="room-divider"></div>
+            <div id="minecraft-content" class="room-data"></div>
+        </div>
+
+    </main>
+
+    <!-- NOTEBOOK ROOM -->
+    <main id="room-notebook" class="room-screen hidden">
+
+        <button class="room-back-button">
+            ← BACK TO UNIVERSE
+        </button>
+
+        <div class="room-content">
+            <div class="room-icon">📖</div>
+            <p class="eyebrow">OUR LITTLE SECRETS</p>
+            <h2>Twinn Notebook</h2>
+
+            <p class="room-description">
+                A little place for our thoughts,
+                notes and messages.
+            </p>
+
+            <div class="room-divider"></div>
+            <div id="notebook-content" class="room-data"></div>
+        </div>
+
+    </main>
+
+    <!-- MEMORY ROOM -->
+    <main id="room-memory" class="room-screen hidden">
+
+        <button class="room-back-button">
+            ← BACK TO UNIVERSE
+        </button>
+
+        <div class="room-content">
+            <div class="room-icon">📸</div>
+            <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+            <h2>Memory Island</h2>
+
+            <p class="room-description">
+                Some moments deserve a place
+                where we can visit them again.
+            </p>
+
+            <div class="room-divider"></div>
+            <div id="memory-content" class="room-data"></div>
+        </div>
+
+    </main>
+
+    <!-- ROBLOX WORLD -->
+    <main id="room-roblox" class="room-screen hidden">
+        <button class="room-back-button">← BACK TO UNIVERSE</button>
+        <div class="room-content">
+            <div class="room-icon">🎮</div>
+            <p class="eyebrow">OUR GAMING MEMORIES</p>
+            <h2>Our Roblox World</h2>
+            <p class="room-description">Our games, funny moments, gossip and favorite memories together.</p>
+            <div class="room-divider"></div>
+            <div id="roblox-content" class="room-data"></div>
+        </div>
+    </main>
+
+    <!-- MEMORY HOUSE -->
+    <main id="memory-house-screen" class="memory-house-screen hidden">
+
+        <div id="memory-house-canvas"></div>
+
+        <header class="house-topbar">
+            <button id="house-back-button" type="button">
+                ← UNIVERSE
+            </button>
+
+            <div class="house-title">
+                <span>🏡</span>
+                <div>
+                    <strong>MEMORY HOUSE</strong>
+                    <small>OUR LITTLE PLACE</small>
+                </div>
+            </div>
+
+            <button id="house-museum-button" type="button">
+                🖼️ MUSEUM
+            </button>
+        </header>
+
+        <div class="house-hint" id="house-hint">
+            EXPLORE THE GARDEN · ENTER THE HOUSE
+        </div>
+
+        <div class="house-status" id="house-status">
+            <span class="status-dot"></span>
+            <span id="house-status-text">Loading your little world...</span>
+        </div>
+
+        <!-- MOBILE CONTROLS -->
+        <div class="house-controls" id="house-controls">
+
+            <div class="joystick-wrap">
+                <div class="house-joystick" id="house-joystick" aria-label="Movement joystick">
+                    <div class="house-joystick-knob" id="house-joystick-knob"></div>
+                </div>
+            </div>
+
+            <div class="action-pad">
+                <button type="button" class="jump-button" data-action="jump">
+                    ↑<small>JUMP</small>
+                </button>
+
+                <button type="button" data-action="run">RUN</button>
+                <button type="button" data-action="crouch">CROUCH</button>
+            </div>
+
+        </div>
+
+        <button type="button" id="house-interact" class="house-interact hidden">
+            INTERACTUAR
+        </button>
+
+        <!-- MUSEUM PANEL -->
+        <section class="museum-panel hidden" id="museum-panel">
+
+            <div class="museum-panel-header">
+                <div>
+                    <p>OUR LITTLE COLLECTION</p>
+                    <h2>Memory Museum ♡</h2>
+                    <span id="museum-count">0 memories</span>
+                </div>
+
+                <button type="button" id="museum-close">✕</button>
+            </div>
+
+            <p class="museum-description">
+                Every picture here comes from Memory Island.
+                Save a memory there and it will appear in this museum.
+            </p>
+
+            <div id="museum-frames" class="museum-frames"></div>
+
+        </section>
+
+        <!-- PHOTO DETAILS -->
+        <div class="memory-photo-overlay hidden" id="memory-photo-overlay">
+
+            <article class="memory-photo-card">
+
+                <button type="button" id="memory-photo-close">✕</button>
+
+                <img id="memory-photo-image" src="" alt="Memory photograph">
+
+                <div class="memory-photo-info">
+                    <p id="memory-photo-date"></p>
+                    <h2 id="memory-photo-title"></h2>
+                    <p id="memory-photo-description"></p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- ORIGINAL PROJECT LOGIC -->
+<script src="js/main.js"></script>
+
+<!-- 3D ISLAND ENGINE -->
+<script type="module" src="js/island-3d.js"></script>
+
+<!-- MEMORY HOUSE -->
+<script type="module" src="js/memory-house.js"></script>
+
+</body>
+</html>
